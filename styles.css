@@ -1,0 +1,33 @@
+.contenedorA,.contenedorH, .contenedorI{
+
+    background-color: rgb(105, 105, 186);
+    height: 40px;
+    width: 140px;
+    margin: 4px;
+
+}
+
+.contenedor1{
+    background-color: blue;
+    height: 170px;
+    width: 150px;
+    margin: 20px;
+}
+
+.contenedor2{
+    background-color: rgb(225, 255, 0);
+    height: 100px;
+    width: 100px;
+}
+
+.contenedor3{
+    background-color: rgb(252, 0, 0);
+    height: 100px;
+    width: 100px;
+}
+
+.contenedor4{
+    background-color: rgb(0, 0, 0);
+    height: 100px;
+    width: 100px;
+}
